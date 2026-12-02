@@ -63,4 +63,4 @@ The first command needs the Vivado simulator on `PATH` and uses a behavioral AXI
 
 The NoC exercises follow the [AMD Vivado 2024.1 NoC/DDRMC Design Flow Tutorials](https://github.com/Xilinx/Vivado-Design-Tutorials/tree/2024.1/Device_Architecture_Tutorials/Versal/NoC_DDRMC/Intro_Design_Flow). The `lesson04.csv` stimulus uses the [Apache 2.0 license](docs/licenses/Apache-2.0.txt) identified in its source header. Vivado supplies the AMD NoC, DDR, and debug IP.
 
-Academic project developed by **Gianluca Siena and Riccardo Danei** and supervised by **Christian Valenti and Riccardo La Cesa**.
+An academic project developed by **Gianluca Siena and Riccardo Danei**under the supervision of **Christian Valenti and Riccardo La Cesa**.
