@@ -1,0 +1,11 @@
+/build/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.pdi
+*.ltx
+*.xsa
